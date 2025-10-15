@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Real time routing system**
 
-- 🌱 I’m currently learning **React JS**
+- 🌱 I’m currently learning **React JS and express **
 
 - 📫 How to reach me **srustitd@gmail.com**
 
